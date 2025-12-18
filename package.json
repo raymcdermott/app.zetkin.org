@@ -157,7 +157,7 @@
     "next-transpile-modules": "^4.1.0",
     "npm-run-all2": "^6.0.4",
     "prettier": "^2.5.1",
-    "storybook": "^8.1.10",
+    "storybook": "^8.6.15",
     "ts-jest": "^29.4.5",
     "ts-loader": "^9.2.6",
     "ts-mockito": "^2.6.1",
